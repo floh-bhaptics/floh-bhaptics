@@ -71,12 +71,13 @@ Here is a list of the published mods so far:
 | [Gunman Contracts](https://github.com/floh-bhaptics/GunmanContracts_bhaptics) | [Steam](https://store.steampowered.com/app/2421750/) | | vest, arms |  |
 | [Red Dead Redemption (RDRVR)](https://github.com/floh-bhaptics/RDR_bhaptics) | [Steam](https://store.steampowered.com/app/2668510/) | | vest, arms |  |
 | [After The Fall](https://github.com/floh-bhaptics/AfterTheFall_bhaptics) | [Steam](https://store.steampowered.com/app/751630/) | | vest, arms |  |
-| [Titanfall 2 VR](https://github.com/floh-bhaptics/Titanfall2VR_bhaptics) | [Steam](https://store.steampowered.com/app/1237970/) | | vest, arms |  |
+| [Titanfall 2 VR](https://github.com/floh-bhaptics/Titanfall2VR_bhaptics) | [Steam](https://store.steampowered.com/app/1237970/) | | vest, arms, TactVisor |  |
 | [Into Black](https://github.com/floh-bhaptics/IntoBlack_bhaptics) | [Steam](https://store.steampowered.com/app/3606610/) | | vest, arms |  |
-| [I Expect You To Die](https://github.com/floh-bhaptics/IExpectYouToDie1_bhaptics) | [Steam](https://store.steampowered.com/app/587430/) | | vest, arms |  |
-| [I Expect You To Die 3](https://github.com/floh-bhaptics/IExpectYouToDie3_bhaptics) | [Steam](https://store.steampowered.com/app/2296380/) | | vest, arms |  |
+| [I Expect You To Die](https://github.com/floh-bhaptics/IExpectYouToDie1_bhaptics) | [Steam](https://store.steampowered.com/app/587430/) | | vest, arms, TactVisor |  |
+| [I Expect You To Die 3](https://github.com/floh-bhaptics/IExpectYouToDie3_bhaptics) | [Steam](https://store.steampowered.com/app/2296380/) | | vest, arms, TactVisor |  |
 | [SUPERHOT VR](https://github.com/floh-bhaptics/SuperhotVR_bhaptics) | [Steam](https://store.steampowered.com/app/617830/) | | vest, arms |  |
-| [Medal of Honor: Above and Beyond](https://github.com/floh-bhaptics/MOHABHaptics) | [Steam](https://store.steampowered.com/app/1402320/) | | vest, arms, Tactal |  |
+| [Medal of Honor: Above and Beyond](https://github.com/floh-bhaptics/MOHABHaptics) | [Steam](https://store.steampowered.com/app/1402320/) | | vest, arms, TactVisor |  |
+| [Green Hell VR](https://github.com/floh-bhaptics/GreenHellVR_bhaptics) | [Steam](https://store.steampowered.com/app/1782330/) | | vest, arms, hands |  |
 
 
 <!---
